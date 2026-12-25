@@ -1,0 +1,46 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "flotille-bridge-to-gatherpress/past-event",
+  "version": "0.2.0",
+  "title": "Past Event Label",
+  "category": "gatherpress",
+  "description": "A label shown only once the event has ended, on its page and in lists.",
+  "keywords": [
+    "past",
+    "ended",
+    "expired",
+    "over"
+  ],
+  "textdomain": "flotille-bridge-to-gatherpress",
+  "attributes": {
+    "label": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "usesContext": [
+    "postId",
+    "postType"
+  ],
+  "supports": {
+    "html": false,
+    "color": {
+      "text": true,
+      "background": true,
+      "link": false
+    },
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true
+    },
+    "interactivity": false
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php"
+}

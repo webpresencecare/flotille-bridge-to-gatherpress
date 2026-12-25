@@ -1,0 +1,32 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "flotille-bridge-to-gatherpress/event-organizers",
+	"version": "0.2.0",
+	"title": "Event Organizers",
+	"category": "gatherpress",
+	"description": "The event's organizers, each linked to their website, with their email and phone when chosen. Shows nothing when the event has none.",
+	"keywords": [ "organizer", "organiser", "host", "contact" ],
+	"textdomain": "flotille-bridge-to-gatherpress",
+	"attributes": {
+		"showEmail": {
+			"type": "boolean",
+			"default": false
+		},
+		"showPhone": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"usesContext": [ "postId", "postType" ],
+	"supports": {
+		"html": false,
+		"color": { "text": true, "background": true, "link": true },
+		"spacing": { "margin": true, "padding": true },
+		"typography": { "fontSize": true, "lineHeight": true },
+		"interactivity": false
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php"
+}

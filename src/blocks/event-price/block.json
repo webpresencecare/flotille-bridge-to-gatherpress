@@ -1,0 +1,38 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "flotille-bridge-to-gatherpress/event-price",
+	"version": "0.2.0",
+	"title": "Event Price",
+	"category": "gatherpress",
+	"description": "The event's price, from the Price panel of the event. Shows nothing when the event has no price.",
+	"keywords": [ "price", "cost", "fee", "tarif" ],
+	"textdomain": "flotille-bridge-to-gatherpress",
+	"attributes": {
+		"textBefore": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"usesContext": [ "postId", "postType" ],
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"color": {
+			"text": true,
+			"background": true,
+			"link": false
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"typography": {
+			"fontSize": true,
+			"lineHeight": true
+		},
+		"interactivity": false
+	},
+	"editorScript": "file:./index.js",
+	"render": "file:./render.php"
+}

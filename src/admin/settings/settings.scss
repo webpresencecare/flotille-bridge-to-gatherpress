@@ -1,0 +1,38 @@
+/**
+ * Settings screen layout; the controls keep WordPress's own look.
+ * DataForm's own styles are bundled (WordPress does not provide them).
+ */
+@use "@wordpress/dataviews/build-style/style";
+
+.flotille-bridge-to-gatherpress-settings {
+	max-width: 40rem;
+	margin-block-start: 1rem;
+
+	.components-notice,
+	.components-card {
+		margin: 0 0 1rem;
+	}
+
+	.components-card h2 {
+		margin: 0;
+		font-size: 1.1em;
+	}
+}
+
+.flotille-bridge-to-gatherpress-settings-actions {
+	margin-block-start: 1.5rem;
+}
+
+.flotille-bridge-to-gatherpress-settings-error {
+	margin: 0.5rem 0 0;
+	color: #cc1818;
+}
+
+/*
+ * DataForm's bundled switch draws on and off marks that WordPress's own
+ * components stylesheet does not style yet: hidden, so the switches look like
+ * WordPress's. Remove this rule once that stylesheet styles the marks.
+ */
+.flotille-bridge-to-gatherpress-settings svg.components-form-toggle__label {
+	display: none;
+}

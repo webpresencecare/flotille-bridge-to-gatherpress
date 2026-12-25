@@ -1,0 +1,12 @@
+/**
+ * Event Organizers: a plain list, one organizer per line.
+ */
+.wp-block-flotille-bridge-to-gatherpress-event-organizers {
+	list-style: none;
+	padding-inline-start: 0;
+
+	a + a,
+	a:not(:first-child) {
+		margin-inline-start: 0.5em;
+	}
+}

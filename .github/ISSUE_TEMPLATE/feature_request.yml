@@ -1,0 +1,19 @@
+name: Feature request
+description: Suggest something new.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: "Flotille Bridge to GatherPress adds only what GatherPress and WordPress core lack: please say whether they can already do part of it."
+  - type: textarea
+    id: need
+    attributes:
+      label: What you need
+      description: The problem first, then the idea.
+    validations:
+      required: true
+  - type: textarea
+    id: core
+    attributes:
+      label: What GatherPress and WordPress core do today
+      description: Their features, or other plugins you tried.
