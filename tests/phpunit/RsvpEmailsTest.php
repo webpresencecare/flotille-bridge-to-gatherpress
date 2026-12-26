@@ -125,6 +125,40 @@ class RsvpEmailsTest extends Bridge_TestCase {
 		$this->assertSame( 'not_attending|0', get_comment_meta( $id, Rsvp_Emails::NOTIFIED, true ) );
 	}
 
+	public function test_the_answer_before_and_the_guests_before_are_two_entries_for_translators(): void {
+		$event = $this->event();
+		$now   = array(
+			'status' => 'not_attending',
+			'guests' => 3,
+		);
+		$then  = array(
+			'status' => 'attending',
+			'guests' => 1,
+		);
+		$body  = Rsvp_Emails::compose( Rsvp_Emails::CHANGE, $event, 'Sam', 'sam@example.org', $now, $then )['body'];
+		$this->assertStringContainsString( 'Answer: Not attending (before: Attending)', $body );
+		$this->assertStringContainsString( 'Guests: 3 (before: 1)', $body );
+
+		add_filter(
+			'gettext_with_context_flotille-bridge-to-gatherpress',
+			static function ( $translation, $text, $context ) {
+				if ( '%1$s (before: %2$s)' !== $text ) {
+					return $translation;
+				}
+				$by_context = array(
+					'answer now and before'           => '%1$s [answer before: %2$s]',
+					'number of guests now and before' => '%1$s [guests before: %2$s]',
+				);
+				return $by_context[ $context ] ?? $translation;
+			},
+			10,
+			3
+		);
+		$body = Rsvp_Emails::compose( Rsvp_Emails::CHANGE, $event, 'Sam', 'sam@example.org', $now, $then )['body'];
+		$this->assertStringContainsString( 'Answer: Not attending [answer before: Attending]', $body );
+		$this->assertStringContainsString( 'Guests: 3 [guests before: 1]', $body );
+	}
+
 	public function test_several_changes_before_the_email_send_one_and_back_and_forth_sends_none(): void {
 		$this->emails_on();
 		$event = $this->event();

@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-26T09:54:31+01:00\n"
-"Project-Id-Version: Flotille Bridge to GatherPress - Integrations for GatherPress 0.2.7\n"
+"POT-Creation-Date: 2026-12-26T13:31:25+01:00\n"
+"Project-Id-Version: Flotille Bridge to GatherPress - Integrations for GatherPress 0.2.8\n"
 "Report-Msgid-Bugs-To: https://github.com/webpresencecare/flotille-bridge-to-gatherpress/issues\n"
 "X-Domain: flotille-bridge-to-gatherpress\n"
 "X-Generator: WP-CLI 3.1.0-alpha-909b036\n"
@@ -242,10 +242,16 @@ msgid "Email: %s"
 msgstr ""
 
 #. translators: 1: the answer now, 2: the answer before.
-#. translators: 1: number of guests now, 2: number of guests before.
 #: includes/class-rsvp-emails.php:607
+#, php-format
+msgctxt "answer now and before"
+msgid "%1$s (before: %2$s)"
+msgstr ""
+
+#. translators: 1: number of guests now, 2: number of guests before.
 #: includes/class-rsvp-emails.php:611
 #, php-format
+msgctxt "number of guests now and before"
 msgid "%1$s (before: %2$s)"
 msgstr ""
 

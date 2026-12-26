@@ -604,11 +604,11 @@ final class Rsvp_Emails {
 		$guests   = number_format_i18n( $now['guests'] );
 		if ( null !== $before && $before['status'] !== $now['status'] ) {
 			/* translators: 1: the answer now, 2: the answer before. */
-			$response = sprintf( __( '%1$s (before: %2$s)', 'flotille-bridge-to-gatherpress' ), $response, self::status_label( $before['status'] ) );
+			$response = sprintf( _x( '%1$s (before: %2$s)', 'answer now and before', 'flotille-bridge-to-gatherpress' ), $response, self::status_label( $before['status'] ) );
 		}
 		if ( null !== $before && $before['guests'] !== $now['guests'] ) {
 			/* translators: 1: number of guests now, 2: number of guests before. */
-			$guests = sprintf( __( '%1$s (before: %2$s)', 'flotille-bridge-to-gatherpress' ), $guests, number_format_i18n( $before['guests'] ) );
+			$guests = sprintf( _x( '%1$s (before: %2$s)', 'number of guests now and before', 'flotille-bridge-to-gatherpress' ), $guests, number_format_i18n( $before['guests'] ) );
 		}
 		/* translators: %s: the person's answer, for example Attending. */
 		$lines[] = sprintf( __( 'Answer: %s', 'flotille-bridge-to-gatherpress' ), $response );

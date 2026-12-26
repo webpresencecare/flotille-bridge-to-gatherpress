@@ -1,6 +1,6 @@
 {
   "name": "flotille-bridge-to-gatherpress",
-  "version": "0.2.7",
+  "version": "0.2.8",
   "private": true,
   "description": "Flotille Bridge to GatherPress: the settings screen, the event editor's panel and the blocks.",
   "license": "GPL-2.0-or-later",
