@@ -286,7 +286,7 @@ final class Routes {
 	}
 
 	/**
-	 * The guarded routes: each one's base route (for example `/wp/v2/flotille_btg_item`) and capability.
+	 * The guarded routes: each one's base route (for example `/wp/v2/flotille_btg_organizer`) and capability.
 	 *
 	 * @return array<string, string> Base route => capability.
 	 */
@@ -320,7 +320,7 @@ final class Routes {
 		}
 		$route = (string) preg_replace( '#/+#', '/', $request->get_route() );
 		foreach ( self::guarded() as $base => $capability ) {
-			// Any letter case (/wp/v2/FLOTILLE_BRIDGE_TO_GATHERPRESS_ITEM), as core matches routes.
+			// Any letter case (/wp/v2/FLOTILLE_BTG_ORGANIZER), as core matches routes.
 			if ( preg_match( '#^' . preg_quote( $base, '#' ) . '(/|$)#i', $route ) && ! current_user_can( $capability ) ) {
 				return new WP_Error(
 					'rest_forbidden',

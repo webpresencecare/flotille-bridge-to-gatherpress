@@ -1,7 +1,7 @@
 <?php
 /**
  * Price (feature `price`): a price per event, as free text ("CHF 25, members 15"), in the post meta META. It is
- * edited in the event editor's sidebar (Price panel, src/editor) and shown by the Event Price block
+ * edited in the event editor's sidebar (Price panel, src/admin/editor) and shown by the Event Price block
  * (`flotille-bridge-to-gatherpress/event-price`), which shows nothing for an event without a price. The meta is in
  * the REST API, so core's block bindings (a Paragraph bound to it) work too.
  *

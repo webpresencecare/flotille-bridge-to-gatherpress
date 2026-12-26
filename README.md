@@ -85,7 +85,7 @@ Every way into the plugin goes through one class, and one test calls each of the
 
 ## Development
 
-The settings screen, the event editor's panel and the blocks are built with `@wordpress/scripts` (`src/admin` into `build/admin`, `src/blocks` into `build/blocks` with its manifest, all committed: the release zip ships them as built and tested). The blocks are dynamic and need no front-end script (the Calendar Filter is a plain form). DataForm (`@wordpress/dataviews/wp`) is bundled: WordPress does not provide it. After every build, `bin/guard-build.mjs` adds the direct access guard to the generated PHP files; `bin/build-zip.sh` refuses a build without it.
+The settings screen, the event editor's panel and the blocks are built with `@wordpress/scripts` (`src/admin` into `build/admin`, `src/blocks` into `build/blocks` with its manifest, all committed: the release zip ships them as built and tested). The blocks are dynamic and need no front-end script (the Calendar Filter is a plain form). DataForm (`@wordpress/dataviews/wp`) is bundled: WordPress does not provide it. After every build, `bin/guard-build.mjs` adds the direct access guard to the generated PHP files; `bin/build-zip.sh` refuses a build without it. After every build, `bin/third-party-notices.js` writes `build/third-party-notices.txt`: the npm packages whose code webpack put into the built files (`webpack.config.js` adds that list to wp-scripts' own configuration), each with its version, license and license text.
 
 ```
 npm install
@@ -107,7 +107,15 @@ vendor/bin/phpunit                              # multisite
 vendor/bin/phpunit -c phpunit-single.xml.dist   # single site
 ```
 
-PHPUnit runs on its own test database, never on a site's data, with GatherPress loaded and its RSVPs made through GatherPress's own API; FluentSMTP is not loaded (it replaces `wp_mail()`): the tests stand in for its settings helper, and read the emails from WordPress's test mailer. The Playwright tests (`tests/e2e/`) run against a WordPress multisite with WP-CLI, GatherPress and the plugin active on the main site, WordPress in the folder the `E2E_WP_PATH` environment variable names (or where WP-CLI finds it from the current folder), with your own `playwright.config` (`baseURL` the main site, logged in as a super admin); they put back every setting and delete what they made.
+PHPUnit runs on its own test database, never on a site's data, with GatherPress loaded and its RSVPs made through GatherPress's own API; FluentSMTP is not loaded (it replaces `wp_mail()`): the tests stand in for its settings helper, and read the emails from WordPress's test mailer.
+
+**Browser tests.** The Playwright tests in `tests/e2e/` are not run on GitHub, and nothing in this repository installs or configures Playwright. To run them you need `@playwright/test` and `@axe-core/playwright` installed yourself; a Playwright configuration of your own (`testDir` this folder, `baseURL` the main site's address, and the stored login of a network administrator); and WP-CLI (`wp`) on the same machine, working on that network. The tests read one environment variable, `E2E_WP_PATH` (the WordPress folder; without it WP-CLI finds WordPress from the folder the tests run in). They expect a WordPress multisite used for tests, never a live one: a subdirectory network in English with GatherPress and this plugin installed (they need not be active). With FluentSMTP installed too, its test runs; without it, that test is skipped. They create a site of their own (`/fbtg-e2e-<number>/`), activate GatherPress, the plugin and FluentSMTP on that site only, and delete the site at the end, with everything made on it.
+
+**Translations.** `languages/flotille-bridge-to-gatherpress.pot` is the template translators start from, made with WP-CLI from the PHP files and the built scripts. Refresh it after `npm run build` when texts have changed, from the plugin's folder:
+
+```
+wp i18n make-pot . languages/flotille-bridge-to-gatherpress.pot --exclude=node_modules,vendor,tests,src,bin,stubs,dist --headers='{"Report-Msgid-Bugs-To":"https://github.com/webpresencecare/flotille-bridge-to-gatherpress/issues"}'
+```
 
 **On GitHub** (`.github/workflows/ci.yml`, every push to `main` and every pull request): php -l on PHP 8.4 and 8.5, PHPCS, PHPStan (PHP 8.4), JavaScript and style lint with a fresh build equal to the committed `build/`, PHPUnit multisite and single site on PHP 8.4 and 8.5, each against the newest WordPress release and the nightly and GatherPress from wordpress.org. Playwright stays local (it needs a running network). Wait for the green tick on the commit before tagging a release: a tag `vX.Y.Z` builds `<slug>.zip` (`bin/build-zip.sh`) and publishes the release.
 
@@ -121,4 +129,4 @@ Reviews, tests and issues are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-GPL-2.0-or-later.
+GPL-2.0-or-later. The built scripts contain code of npm packages under their own licenses (most of them MIT): `build/third-party-notices.txt`, also in the release zip, names each one with its version and its license text.

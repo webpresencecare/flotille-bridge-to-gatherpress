@@ -4,7 +4,7 @@ Tags: gatherpress, events, rsvp, calendar, import
 Requires at least: 7.2
 Tested up to: 7.2
 Requires PHP: 8.4
-Stable tag: 0.2.5
+Stable tag: 0.2.6
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -41,6 +41,10 @@ With RSVP emails on, a person's name, email address, answer and number of guests
 Deleting the plugin keeps its data unless "Delete data on uninstall" is on in a site's settings (each site decides for itself): then its settings, prices, organizers and topic colors go. GatherPress's events, topics, venues and RSVPs stay, imported ones too.
 
 == Changelog ==
+
+= 0.2.6 =
+* The release zip now holds a translations template (languages/flotille-bridge-to-gatherpress.pot) and build/third-party-notices.txt: the npm packages inside the built scripts, each with its version and license.
+* Documentation: the security notes now list the three scheduled tasks of the RSVP emails, as README.md does. No change in behavior.
 
 = 0.2.5 =
 * Topics: another example color in the color field.

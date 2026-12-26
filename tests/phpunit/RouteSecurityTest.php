@@ -162,10 +162,10 @@ class RouteSecurityTest extends Bridge_TestCase {
 	}
 
 	public function test_every_guarded_core_route_refuses_outsiders_in_any_letter_case(): void {
+		// The plugin's one guarded core route is the Organizers taxonomy's, registered while that feature is on.
+		\Flotille\Bridge_To_GatherPress\Organizers::register();
 		$guarded = array_keys( Routes::guarded() );
-		if ( ! $guarded ) {
-			$this->markTestSkipped( 'The plugin guards no core route (it has no post type or taxonomy of its own).' );
-		}
+		$this->assertSame( array( '/wp/v2/' . \Flotille\Bridge_To_GatherPress\Organizers::TAXONOMY ), $guarded, 'The Organizers taxonomy is guarded.' );
 		$id = $this->private_posts();
 		// A REST server built in an earlier test may not know a post type or taxonomy registered since.
 		$GLOBALS['wp_rest_server'] = null;

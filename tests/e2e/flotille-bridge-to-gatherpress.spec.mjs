@@ -70,20 +70,70 @@ test.beforeAll( () => {
 	wp( site, 'plugin', 'activate', 'gatherpress', SLUG );
 } );
 
-test.afterAll( () => {
+// The test site is deleted at the end. A request to it that is still being answered then finds its tables gone, and
+// WordPress logs a database error ("Table '..._options' doesn't exist"). Three things can still be reading the site:
+// the last page's own requests (the editor keeps asking the server); WordPress's scheduled tasks, which a page view
+// starts when it ends, in a request of their own that no browser sees; and the WP-CLI command that deletes the site,
+// which looks for due tasks when it ends, like a page view. The hooks below wait for the first two and keep the
+// commands of afterAll from the third.
+
+// Requests of the current test's page to the network that have not been answered yet.
+const unanswered = new Set();
+
+// For a WP-CLI command: it starts no scheduled tasks and does not look for them when it ends.
+const NO_TASKS =
+	"--exec=defined( 'DISABLE_WP_CRON' ) || define( 'DISABLE_WP_CRON', true );";
+
+test.beforeEach( ( { page } ) => {
+	unanswered.clear();
+	page.on( 'request', ( request ) => {
+		if ( request.url().startsWith( root ) ) {
+			unanswered.add( request );
+		}
+	} );
+	page.on( 'requestfinished', ( request ) => unanswered.delete( request ) );
+	page.on( 'requestfailed', ( request ) => unanswered.delete( request ) );
+} );
+
+test.afterEach( async ( { page } ) => {
+	// Nothing new leaves the page, and what is on its way is answered (WordPress has ended those requests) before
+	// the page is closed: at most ten seconds, then the test goes on. A page that a failed test left closed has
+	// nothing on its way.
+	if ( page.isClosed() ) {
+		return;
+	}
+	await page.route( '**/*', ( route ) => route.abort() );
+	const until = Date.now() + 10000;
+	while ( unanswered.size && Date.now() < until ) {
+		await page.waitForTimeout( 100 );
+	}
+} );
+
+test.afterAll( async () => {
 	if ( siteId ) {
+		// Scheduled tasks started by the last page views: WordPress keeps a lock (the transient doing_cron) while
+		// they run and takes it away when they are over. Wait for that, at most ten seconds (the lock stays when
+		// the tasks could not start).
+		const until = Date.now() + 10000;
+		while (
+			Date.now() < until &&
+			tryWp( site, 'transient', 'get', 'doing_cron', NO_TASKS )
+		) {
+			await new Promise( ( resolve ) => setTimeout( resolve, 500 ) );
+		}
 		// FluentSMTP keeps its email log table when a site is deleted: drop the one it made here.
-		const prefix = wp( site, 'db', 'prefix' );
+		const prefix = wp( site, 'db', 'prefix', NO_TASKS );
 		if ( /^\w+$/.test( prefix ) ) {
 			tryWp(
 				site,
 				'db',
 				'query',
-				`DROP TABLE IF EXISTS ${ prefix }fsmpt_email_logs`
+				`DROP TABLE IF EXISTS ${ prefix }fsmpt_email_logs`,
+				NO_TASKS
 			);
 		}
 		// From the site itself, so GatherPress (active there only) drops its own table with the site's.
-		wp( site, 'site', 'delete', siteId, '--yes' );
+		wp( site, 'site', 'delete', siteId, '--yes', NO_TASKS );
 	}
 } );
 

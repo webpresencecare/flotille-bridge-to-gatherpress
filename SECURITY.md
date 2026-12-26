@@ -54,7 +54,7 @@ Before tagging a release, go through every point for the code that changed since
 18. [ ] **Nothing too early**: no `current_user_can()`, `wp_get_current_user()` or `is_user_logged_in()` in filters that can run before `plugins_loaded`; translations from `init`.
 19. [ ] **No work on every request**: no writes, remote calls or upgrades while plugins load; no sessions or cookies for visitors; assets only where they are used.
 20. [ ] **No unbounded growth**: logs and tables have a retention; large options are not autoloaded.
-21. [ ] **Cron**: the `cron_schedules` filter adds to the list, never replaces it; jobs run on every site that needs them. The plugin has single events only (`Rsvp_Emails::HOOK`, `Rsvp_Emails::REMOVED_HOOK`), taken away once their email went out.
+21. [ ] **Cron**: the `cron_schedules` filter adds to the list, never replaces it; jobs run on every site that needs them. The plugin has single events only: `Rsvp_Emails::HOOK` and `Rsvp_Emails::REMOVED_HOOK`, taken away once their email went out, and `Rsvp_Emails::SUMMARY_HOOK`, which runs once, planned at most 10 minutes ahead (later behind a page cache).
 22. [ ] **No `wp_cache_flush()`** (it empties the whole network's cache): delete the plugin's own keys.
 
 ### PHP and standards
