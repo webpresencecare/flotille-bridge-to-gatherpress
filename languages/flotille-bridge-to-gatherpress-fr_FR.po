@@ -1,0 +1,698 @@
+# French translation of Flotille Bridge to GatherPress - Integrations for GatherPress 0.2.6.
+# This file is distributed under the same license as the plugin (GPL-2.0-or-later).
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-12-26 08:21:16+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: fr_FR\n"
+"Project-Id-Version: Flotille Bridge to GatherPress - Integrations for GatherPress 0.2.6\n"
+"X-Domain: flotille-bridge-to-gatherpress\n"
+
+#: build/blocks/past-event/block.json
+msgctxt "block keyword"
+msgid "over"
+msgstr "fini"
+
+#: build/blocks/past-event/block.json
+msgctxt "block keyword"
+msgid "expired"
+msgstr "expiré"
+
+#: build/blocks/past-event/block.json
+msgctxt "block keyword"
+msgid "ended"
+msgstr "terminé"
+
+#: build/blocks/past-event/block.json
+msgctxt "block keyword"
+msgid "past"
+msgstr "passé"
+
+#: build/blocks/past-event/block.json
+msgctxt "block description"
+msgid "A label shown only once the event has ended, on its page and in lists."
+msgstr "Un libellé affiché uniquement une fois l’évènement terminé, sur sa page et dans les listes."
+
+#: build/blocks/past-event/block.json
+msgctxt "block title"
+msgid "Past Event Label"
+msgstr "Libellé d’évènement passé"
+
+#: build/blocks/event-price/block.json
+msgctxt "block keyword"
+msgid "tarif"
+msgstr "tarif"
+
+#: build/blocks/event-price/block.json
+msgctxt "block keyword"
+msgid "fee"
+msgstr "frais"
+
+#: build/blocks/event-price/block.json
+msgctxt "block keyword"
+msgid "cost"
+msgstr "coût"
+
+#: build/blocks/event-price/block.json
+msgctxt "block keyword"
+msgid "price"
+msgstr "prix"
+
+#: build/blocks/event-price/block.json
+msgctxt "block description"
+msgid "The event's price, from the Price panel of the event. Shows nothing when the event has no price."
+msgstr "Le prix de l’évènement, saisi dans le panneau Prix de l’évènement. N’affiche rien quand l’évènement n’a pas de prix."
+
+#: build/blocks/event-price/block.json
+msgctxt "block title"
+msgid "Event Price"
+msgstr "Prix de l’évènement"
+
+#: build/blocks/event-organizers/block.json
+msgctxt "block keyword"
+msgid "contact"
+msgstr "contact"
+
+#: build/blocks/event-organizers/block.json
+msgctxt "block keyword"
+msgid "host"
+msgstr "hôte"
+
+#: build/blocks/event-organizers/block.json
+msgctxt "block keyword"
+msgid "organiser"
+msgstr "organisatrice"
+
+#: build/blocks/event-organizers/block.json
+msgctxt "block keyword"
+msgid "organizer"
+msgstr "organisateur"
+
+#: build/blocks/event-organizers/block.json
+msgctxt "block description"
+msgid "The event's organizers, each linked to their website, with their email and phone when chosen. Shows nothing when the event has none."
+msgstr "Les organisateurs et organisatrices de l’évènement, avec un lien vers leur site web, et leur e-mail et téléphone si vous le choisissez. N’affiche rien quand l’évènement n’en a pas."
+
+#: build/blocks/event-organizers/block.json
+msgctxt "block title"
+msgid "Event Organizers"
+msgstr "Organisateurs/organisatrices de l’évènement"
+
+#: build/blocks/calendar-filter/block.json
+msgctxt "block keyword"
+msgid "events"
+msgstr "évènements"
+
+#: build/blocks/calendar-filter/block.json
+msgctxt "block keyword"
+msgid "calendar"
+msgstr "calendrier"
+
+#: build/blocks/calendar-filter/block.json
+msgctxt "block keyword"
+msgid "topic"
+msgstr "sujet"
+
+#: build/blocks/calendar-filter/block.json
+msgctxt "block keyword"
+msgid "search"
+msgstr "recherche"
+
+#: build/blocks/calendar-filter/block.json
+msgctxt "block keyword"
+msgid "filter"
+msgstr "filtre"
+
+#: build/blocks/calendar-filter/block.json
+msgctxt "block description"
+msgid "A topic dropdown and a search field for visitors. The GatherPress calendars and event lists of the page then show only the matching events."
+msgstr "Une liste déroulante de sujets et un champ de recherche pour les internautes. Les calendriers et listes d’évènements GatherPress de la page n’affichent alors que les évènements correspondants."
+
+#: build/blocks/calendar-filter/block.json
+msgctxt "block title"
+msgid "Calendar Filter"
+msgstr "Filtre du calendrier"
+
+#: build/blocks/past-event/index.js:1
+msgid "Past event label, shown only once the event has ended"
+msgstr "Libellé d’évènement passé, affiché uniquement une fois l’évènement terminé"
+
+#: build/blocks/past-event/index.js:1
+msgid "Shown only once the event has ended."
+msgstr "Affiché uniquement une fois l’évènement terminé."
+
+#: build/blocks/event-price/index.js:1
+msgid "Event price"
+msgstr "Prix de l’évènement"
+
+#: build/blocks/event-price/index.js:1
+msgid "For example “Price:”. Empty: the price alone."
+msgstr "Par exemple « Prix : ». Vide : le prix seul."
+
+#: build/blocks/event-price/index.js:1
+msgid "Text before the price"
+msgstr "Texte avant le prix"
+
+#: build/blocks/event-organizers/index.js:1
+msgid "Event organizers"
+msgstr "Organisateurs/organisatrices de l’évènement"
+
+#: build/blocks/event-organizers/index.js:1
+msgid "Show phone numbers"
+msgstr "Afficher les numéros de téléphone"
+
+#: build/blocks/event-organizers/index.js:1
+msgid "Show email addresses"
+msgstr "Afficher les adresses e-mail"
+
+#: build/blocks/calendar-filter/index.js:1
+msgid "Search field"
+msgstr "Champ de recherche"
+
+#: build/blocks/calendar-filter/index.js:1
+msgid "Topic dropdown"
+msgstr "Liste déroulante de sujets"
+
+#: build/admin/settings.js:243
+msgid "Save changes"
+msgstr "Enregistrer les modifications"
+
+#: build/admin/settings.js:243
+msgid "Settings saved."
+msgstr "Réglages enregistrés."
+
+#: build/admin/settings.js:243
+msgid "A chosen sender address is no longer in FluentSMTP. Those emails go out from the site’s default sender until you choose another address."
+msgstr "Une adresse d’expédition choisie n’est plus dans FluentSMTP. Ces e-mails partent de l’expéditeur par défaut du site jusqu’à ce que vous choisissiez une autre adresse."
+
+#: build/admin/settings.js:243
+msgid "When the plugin is deleted, also delete its settings, prices, organizers, topic colors and notes. GatherPress’s events, topics and venues stay. Off: everything stays."
+msgstr "Quand l’extension est supprimée, supprimer aussi ses réglages, prix, organisateurs/organisatrices, couleurs des sujets et notes. Les évènements, sujets et lieux de GatherPress restent. Désactivé : tout reste."
+
+#: build/admin/settings.js:243
+msgid "Delete data on uninstall"
+msgstr "Supprimer les données à la désinstallation"
+
+#: build/admin/settings.js:243
+msgid "Makes GatherPress events, topics, venues and organizers from the Modern Events Calendar (MEC) data of this site. MEC’s data is not changed; running it again updates instead of making copies."
+msgstr "Crée des évènements, sujets, lieux et organisateurs/organisatrices GatherPress à partir des données de Modern Events Calendar (MEC) de ce site. Les données de MEC ne sont pas modifiées ; relancer l’importation met à jour au lieu de créer des copies."
+
+#: build/admin/settings.js:243
+msgid "Import from Modern Events Calendar"
+msgstr "Importer depuis Modern Events Calendar"
+
+#: build/admin/settings.js:243
+msgid "The event’s background (black or white text, whichever reads better)"
+msgstr "L’arrière-plan de l’évènement (texte noir ou blanc, selon ce qui se lit le mieux)"
+
+#: build/admin/settings.js:243
+msgid "A bar at the start of each event"
+msgstr "Une barre au début de chaque évènement"
+
+#: build/admin/settings.js:243
+msgid "Show the color as"
+msgstr "Afficher la couleur comme"
+
+#: build/admin/settings.js:243
+msgid "A color for each topic (Events, Topics), shown on its events in GatherPress’s calendar."
+msgstr "Une couleur pour chaque sujet (Évènements, Sujets), affichée sur ses évènements dans le calendrier de GatherPress."
+
+#: build/admin/settings.js:243
+msgid "Topic colors"
+msgstr "Couleurs des sujets"
+
+#: build/admin/settings.js:243
+msgid "The Calendar Filter block: a topic dropdown and a search field for visitors, above GatherPress’s calendar or event lists."
+msgstr "Le bloc Filtre du calendrier : une liste déroulante de sujets et un champ de recherche pour les internautes, au-dessus du calendrier ou des listes d’évènements de GatherPress."
+
+#: build/admin/settings.js:243
+msgid "Filter and search"
+msgstr "Filtre et recherche"
+
+#: build/admin/settings.js:243
+msgid "Organizers with email, phone and website (Events, Organizers), chosen in the event editor, and the Event Organizers block."
+msgstr "Les organisateurs et organisatrices, avec e-mail, téléphone et site web (Évènements, Organisateurs/organisatrices), à choisir dans l’éditeur d’évènement, et le bloc Organisateurs/organisatrices de l’évènement."
+
+#: build/admin/settings.js:243
+msgid "The Past Event Label block, shown only once an event has ended, on its page and in lists."
+msgstr "Le bloc Libellé d’évènement passé, affiché uniquement une fois l’évènement terminé, sur sa page et dans les listes."
+
+#: build/admin/settings.js:243
+msgid "Past event label"
+msgstr "Libellé d’évènement passé"
+
+#: build/admin/settings.js:243
+msgid "A Price panel in the event editor’s sidebar, and the Event Price block to show it."
+msgstr "Un panneau Prix dans la colonne latérale de l’éditeur d’évènement, et le bloc Prix de l’évènement pour l’afficher."
+
+#: build/admin/settings.js:243
+msgid "Event updates, reminders and messages to members."
+msgstr "Actualités des évènements, rappels et messages aux membres."
+
+#: build/admin/settings.js:243
+msgid "Other GatherPress emails"
+msgstr "Autres e-mails de GatherPress"
+
+#: build/admin/settings.js:243
+msgid "Confirmation links sent to people who answer, and the emails to organizers above."
+msgstr "Les liens de confirmation envoyés aux personnes qui répondent, et les e-mails à l’équipe organisatrice ci-dessus."
+
+#: build/admin/settings.js:243
+msgid "Needs FluentSMTP, installed and active on this site. Until then, GatherPress’s emails go out from the site’s default sender."
+msgstr "Nécessite FluentSMTP, installé et activé sur ce site. En attendant, les e-mails de GatherPress partent de l’expéditeur par défaut du site."
+
+#: build/admin/settings.js:243
+msgid "GatherPress’s emails go out from addresses of FluentSMTP, so FluentSMTP sends each through its connection. The site’s other emails keep their sender."
+msgstr "Les e-mails de GatherPress partent d’adresses de FluentSMTP, qui envoie donc chacun par sa connexion. Les autres e-mails du site gardent leur expéditeur."
+
+#: build/admin/settings.js:243
+msgid "Choose the sender of GatherPress’s emails"
+msgstr "Choisir l’expéditeur des e-mails de GatherPress"
+
+#: build/admin/settings.js:243
+msgid "Cancellations"
+msgstr "Annulations"
+
+#: build/admin/settings.js:243
+msgid "Changed answers and guest numbers"
+msgstr "Modifications des réponses et du nombre d’invités/invitées"
+
+#: build/admin/settings.js:243
+msgid "New answers"
+msgstr "Nouvelles réponses"
+
+#. translators: 1: most addresses allowed, 2: the site's administration email
+#. address.
+#: build/admin/settings.js:243
+msgid "Up to %1$d addresses, separated by commas or new lines. Empty: the site’s administration email address, %2$s."
+msgstr "Jusqu’à %1$d adresses, séparées par des virgules ou des retours à la ligne. Vide : l’adresse e-mail d’administration du site, %2$s."
+
+#: build/admin/settings.js:242
+msgid "Send to"
+msgstr "Envoyer à"
+
+#: build/admin/settings.js:242
+msgid "An email when someone answers an event’s RSVP, changes the answer or the number of guests, or cancels. Sent once the person has confirmed their answer, in the site’s language, with the event’s totals. Changes made by organizers (on the dashboard, or to someone else’s RSVP from the event editor) send nothing."
+msgstr "Un e-mail quand une personne répond à l’invitation d’un évènement, modifie sa réponse ou le nombre de personnes qui l’accompagnent, ou annule. Envoyé une fois que la personne a confirmé sa réponse, dans la langue du site, avec les totaux de l’évènement. Les modifications faites par l’équipe organisatrice (dans le tableau de bord, ou sur la réservation d’une autre personne depuis l’éditeur d’évènement) n’envoient rien."
+
+#: build/admin/settings.js:242
+msgid "Email organizers about RSVPs"
+msgstr "Prévenir l’équipe organisatrice des réservations par e-mail"
+
+#. translators: %s: email address.
+#: build/admin/settings.js:242
+msgid "%s (not in FluentSMTP: not used)"
+msgstr "%s (absente de FluentSMTP : non utilisée)"
+
+#. translators: 1: email address, 2: FluentSMTP connection.
+#: build/admin/settings.js:241
+msgid "%1$s (%2$s)"
+msgstr "%1$s (%2$s)"
+
+#: build/admin/settings.js:240
+msgid "Site default sender"
+msgstr "Expéditeur par défaut du site"
+
+#: build/admin/settings.js:240
+msgid "Import again"
+msgstr "Importer à nouveau"
+
+#. translators: 1: events created, 2: events updated, 3: events kept as they
+#. are.
+#: build/admin/settings.js:240
+msgid "Import finished: %1$d created, %2$d updated, %3$d kept as they were changed in WordPress."
+msgstr "Importation terminée : %1$d créés, %2$d mis à jour, %3$d conservés car modifiés dans WordPress."
+
+#: build/admin/settings.js:239
+msgid "Import progress"
+msgstr "Progression de l’importation"
+
+#: build/admin/settings.js:239
+msgid "Organizers is off (Event page, above): organizers are not imported."
+msgstr "Le réglage Organisateurs/organisatrices est désactivé (Page de l’évènement, ci-dessus) : les organisateurs et organisatrices ne sont pas importés."
+
+#. translators: %d: number of repeating events.
+#: build/admin/settings.js:239
+msgid "%d repeating events: only their first date is imported."
+msgstr "%d évènements récurrents : seule leur première date est importée."
+
+#. translators: 1: number of events, 2: events imported before, 3: categories,
+#. 4: locations, 5: organizers.
+#: build/admin/settings.js:238
+msgid "Found: %1$d events (%2$d imported before), using %3$d categories, %4$d locations and %5$d organizers."
+msgstr "Trouvé : %1$d évènements (dont %2$d déjà importés), utilisant %3$d catégories, %4$d lieux et %5$d organisateurs/organisatrices."
+
+#: build/admin/settings.js:237
+msgid "No Modern Events Calendar events were found on this site."
+msgstr "Aucun évènement Modern Events Calendar n’a été trouvé sur ce site."
+
+#: build/admin/settings.js:237
+msgid "Uninstall"
+msgstr "Désinstallation"
+
+#: build/admin/settings.js:237 build/admin/settings.js:240
+msgid "Import"
+msgstr "Importation"
+
+#: build/admin/settings.js:237
+msgid "Calendar"
+msgstr "Calendrier"
+
+#: build/admin/settings.js:237
+msgid "Event page"
+msgstr "Page de l’évènement"
+
+#: build/admin/settings.js:237
+msgid "Sender addresses"
+msgstr "Adresses d’expédition"
+
+#: build/admin/settings.js:237 build/admin/settings.js:243
+msgid "RSVP emails"
+msgstr "E-mails de réservation"
+
+#. translators: %d: most addresses allowed.
+#: build/admin/settings.js:237
+msgid "At most %d addresses."
+msgstr "%d adresses au maximum."
+
+#. translators: %s: what was typed.
+#: build/admin/settings.js:236
+msgid "This is not an email address: %s"
+msgstr "Ceci n’est pas une adresse e-mail : %s"
+
+#: build/admin/editor.js:1
+msgid "As it should read, for example “CHF 25, members 15”. Shown by the Event Price block; empty: nothing."
+msgstr "Tel qu’il doit s’afficher, par exemple « 25 CHF, membres 15 ». Affiché par le bloc Prix de l’évènement ; vide : rien."
+
+#: build/admin/editor.js:1 build/admin/settings.js:243
+msgid "Price"
+msgstr "Prix"
+
+#: includes/class-updater.php:419
+msgid "The update package does not have the expected folder. Update stopped."
+msgstr "Le paquet de mise à jour ne contient pas le dossier attendu. Mise à jour interrompue."
+
+#: includes/class-updater.php:416
+msgid "The update package does not match its published checksum. Update stopped."
+msgstr "Le paquet de mise à jour ne correspond pas à sa somme de contrôle publiée. Mise à jour interrompue."
+
+#. translators: 1: plugin name, 2: PHP version the new version needs, 3: PHP
+#. version of the server.
+#: includes/class-updater.php:349
+msgid "%1$s was not updated: the new version needs PHP %2$s, and this server runs PHP %3$s."
+msgstr "L’extension %1$s n’a pas été mise à jour : la nouvelle version nécessite PHP %2$s, et ce serveur utilise PHP %3$s."
+
+#. translators: 1: plugin name, 2: WordPress version the new version needs, 3:
+#. WordPress version of the site.
+#: includes/class-updater.php:337
+msgid "%1$s was not updated: the new version needs WordPress %2$s, and this site runs WordPress %3$s."
+msgstr "L’extension %1$s n’a pas été mise à jour : la nouvelle version nécessite WordPress %2$s, et ce site utilise WordPress %3$s."
+
+#: includes/class-updater.php:313
+msgid "The update package could not be downloaded from GitHub."
+msgstr "Le paquet de mise à jour n’a pas pu être téléchargé depuis GitHub."
+
+#: includes/class-updater.php:305
+msgid "This update package is not the latest release of the plugin. Check for updates again."
+msgstr "Ce paquet de mise à jour n’est pas la dernière version publiée de l’extension. Vérifiez à nouveau les mises à jour."
+
+#: includes/class-updater.php:297
+msgid "This update package belongs to another plugin. Update stopped."
+msgstr "Ce paquet de mise à jour appartient à une autre extension. Mise à jour interrompue."
+
+#: includes/class-topic-colors.php:63
+msgid "The color of this topic’s events in the calendar, as #rrggbb. Empty: none."
+msgstr "La couleur des évènements de ce sujet dans le calendrier, au format #rrggbb. Vide : aucune."
+
+#: includes/class-topic-colors.php:58
+msgid "Calendar color"
+msgstr "Couleur dans le calendrier"
+
+#: includes/class-rsvp-emails.php:665
+msgid "No answer"
+msgstr "Aucune réponse"
+
+#: includes/class-rsvp-emails.php:664
+msgid "Waiting list"
+msgstr "Liste d’attente"
+
+#: includes/class-rsvp-emails.php:663
+msgid "Not attending"
+msgstr "Ne participe pas"
+
+#: includes/class-rsvp-emails.php:662
+msgid "Attending"
+msgstr "Participe"
+
+#. translators: %s: address of the event's RSVPs screen in the dashboard.
+#: includes/class-rsvp-emails.php:632
+msgid "All RSVPs: %s"
+msgstr "Toutes les réservations : %s"
+
+#. translators: %s: address of the event's page.
+#: includes/class-rsvp-emails.php:630
+msgid "Event page: %s"
+msgstr "Page de l’évènement : %s"
+
+#. translators: %s: number of people on the waiting list, guests included.
+#: includes/class-rsvp-emails.php:625
+msgid "On the waiting list: %s"
+msgstr "Sur la liste d’attente : %s"
+
+#. translators: %s: number of people attending, guests included.
+#: includes/class-rsvp-emails.php:622
+msgid "Attending now, guests included: %s"
+msgstr "Participations actuelles, invités et invitées compris : %s"
+
+#. translators: %s: number of guests the person brings.
+#: includes/class-rsvp-emails.php:616
+msgid "Guests: %s"
+msgstr "Invités/invitées : %s"
+
+#. translators: %s: the person's answer, for example Attending.
+#: includes/class-rsvp-emails.php:614
+msgid "Answer: %s"
+msgstr "Réponse : %s"
+
+#. translators: 1: the answer now, 2: the answer before.
+#. translators: 1: number of guests now, 2: number of guests before.
+#: includes/class-rsvp-emails.php:607 includes/class-rsvp-emails.php:611
+msgid "%1$s (before: %2$s)"
+msgstr "%1$s (avant : %2$s)"
+
+#. translators: %s: person's email address.
+#: includes/class-rsvp-emails.php:601
+msgid "Email: %s"
+msgstr "E-mail : %s"
+
+#. translators: %s: person's name.
+#: includes/class-rsvp-emails.php:597
+msgid "Name: %s"
+msgstr "Nom : %s"
+
+#. translators: %s: the event's date and time.
+#: includes/class-rsvp-emails.php:592
+msgid "Date: %s"
+msgstr "Date : %s"
+
+#. translators: %s: event title.
+#: includes/class-rsvp-emails.php:587
+msgid "Event: %s"
+msgstr "Évènement : %s"
+
+#. translators: 1: site name, 2: person's name, 3: event title.
+#: includes/class-rsvp-emails.php:583
+msgid "[%1$s] New RSVP from %2$s for %3$s"
+msgstr "[%1$s] Nouvelle réservation de %2$s pour %3$s"
+
+#. translators: 1: site name, 2: person's name, 3: event title.
+#: includes/class-rsvp-emails.php:579
+msgid "[%1$s] %2$s changed their RSVP for %3$s"
+msgstr "[%1$s] %2$s a modifié sa réservation pour %3$s"
+
+#. translators: 1: site name, 2: person's name, 3: event title.
+#: includes/class-rsvp-emails.php:575
+msgid "[%1$s] %2$s canceled for %3$s"
+msgstr "[%1$s] %2$s a annulé sa réservation pour %3$s"
+
+#: includes/class-routes.php:347
+msgid "An ajax action needs a capability and a name of lowercase letters, digits and underscores."
+msgstr "Une action ajax a besoin d’une permission et d’un nom fait de lettres minuscules, de chiffres et de tirets bas."
+
+#. translators: %s: REST route.
+#: includes/class-routes.php:247
+msgid "The route %s was registered without Routes::rest() and has been removed."
+msgstr "La route %s a été enregistrée sans Routes::rest() et a été retirée."
+
+#: includes/class-routes.php:161
+msgid "refine must be callable."
+msgstr "refine doit pouvoir être appelé."
+
+#: includes/class-routes.php:158
+msgid "an edit_item endpoint needs the post type of its items."
+msgstr "un point de terminaison edit_item a besoin du type de publication de ses éléments."
+
+#: includes/class-routes.php:155
+msgid "a public endpoint needs a reason."
+msgstr "un point de terminaison public a besoin d’une raison."
+
+#: includes/class-routes.php:152
+msgid "every endpoint needs a known policy."
+msgstr "chaque point de terminaison a besoin d’une politique connue."
+
+#: includes/class-routes.php:148
+msgid "give a policy, not a permission_callback."
+msgstr "indiquez une politique (policy), pas un permission_callback."
+
+#. translators: 1: REST route, 2: what is wrong.
+#: includes/class-routes.php:110
+msgid "The route %1$s is not registered: %2$s"
+msgstr "La route %1$s n’est pas enregistrée : %2$s"
+
+#: includes/class-privacy.php:40
+msgid "When RSVP emails are on: when you answer an event’s RSVP, change your answer or cancel, your name, email address, answer and number of guests are emailed to the event’s organizers, so they can plan the event and reply to you."
+msgstr "Quand les e-mails de réservation sont activés : lorsque vous répondez à l’invitation d’un évènement, modifiez votre réponse ou annulez, votre nom, votre adresse e-mail, votre réponse et le nombre de personnes qui vous accompagnent sont envoyés par e-mail à l’équipe organisatrice de l’évènement, pour qu’elle puisse le préparer et vous répondre."
+
+#: includes/class-past-label.php:69 build/blocks/past-event/index.js:1
+msgid "Past event"
+msgstr "Évènement passé"
+
+#: includes/class-organizers.php:102
+msgid "&larr; Go to Organizers"
+msgstr "&larr; Aller aux organisateurs/organisatrices"
+
+#: includes/class-organizers.php:101
+msgid "No organizers found."
+msgstr "Aucun organisateur, aucune organisatrice."
+
+#: includes/class-organizers.php:100
+msgid "Search Organizers"
+msgstr "Rechercher des organisateurs/organisatrices"
+
+#: includes/class-organizers.php:99
+msgid "New Organizer Name"
+msgstr "Nom du nouvel organisateur/de la nouvelle organisatrice"
+
+#: includes/class-organizers.php:98
+msgid "Add Organizer"
+msgstr "Ajouter un organisateur/une organisatrice"
+
+#: includes/class-organizers.php:97
+msgid "Update Organizer"
+msgstr "Mettre à jour l’organisateur/organisatrice"
+
+#: includes/class-organizers.php:96
+msgid "View Organizer"
+msgstr "Voir l’organisateur/organisatrice"
+
+#: includes/class-organizers.php:95
+msgid "Edit Organizer"
+msgstr "Modifier l’organisateur/organisatrice"
+
+#: includes/class-organizers.php:94
+msgid "All Organizers"
+msgstr "Tous les organisateurs/organisatrices"
+
+#: includes/class-organizers.php:92
+msgid "Organizer"
+msgstr "Organisateur/organisatrice"
+
+#: includes/class-organizers.php:91 includes/class-organizers.php:93
+#: build/admin/settings.js:243
+msgid "Organizers"
+msgstr "Organisateurs/organisatrices"
+
+#: includes/class-organizers.php:72
+msgid "Website"
+msgstr "Site web"
+
+#: includes/class-organizers.php:66
+msgid "Phone"
+msgstr "Téléphone"
+
+#: includes/class-organizers.php:60
+msgid "Email"
+msgstr "E-mail"
+
+#: includes/class-mec-import.php:396
+msgid "More information"
+msgstr "Plus d’informations"
+
+#: includes/class-mec-import.php:262
+msgid "Not a MEC event."
+msgstr "Ce n’est pas un évènement MEC."
+
+#. translators: 1: MEC event ID, 2: the error.
+#: includes/class-mec-import.php:243
+msgid "MEC event %1$d: %2$s"
+msgstr "Évènement MEC %1$d : %2$s"
+
+#: includes/class-mec-import.php:122
+msgid "The import from Modern Events Calendar is off."
+msgstr "L’importation depuis Modern Events Calendar est désactivée."
+
+#: includes/class-calendar-filter.php:170
+#: build/blocks/calendar-filter/index.js:1
+msgid "Show events"
+msgstr "Afficher les évènements"
+
+#: includes/class-calendar-filter.php:168
+msgid "Filter events"
+msgstr "Filtrer les évènements"
+
+#: includes/class-calendar-filter.php:162
+msgid "Show all events"
+msgstr "Afficher tous les évènements"
+
+#: includes/class-calendar-filter.php:143
+#: build/blocks/calendar-filter/index.js:1
+msgid "Search events"
+msgstr "Rechercher des évènements"
+
+#: includes/class-calendar-filter.php:134
+#: build/blocks/calendar-filter/index.js:1
+msgid "Topic"
+msgstr "Sujet"
+
+#: includes/class-calendar-filter.php:116
+#: build/blocks/calendar-filter/index.js:1
+msgid "All topics"
+msgstr "Tous les sujets"
+
+#: includes/class-admin.php:85
+msgid "This screen needs JavaScript."
+msgstr "Cet écran nécessite JavaScript."
+
+#: includes/class-admin.php:73 build/blocks/calendar-filter/index.js:1
+#: build/blocks/event-organizers/index.js:1 build/blocks/event-price/index.js:1
+msgid "Settings"
+msgstr "Réglages"
+
+#. Author URI of the plugin
+#: flotille-bridge-to-gatherpress.php:10
+msgid "https://patriciabt.com"
+msgstr "https://patriciabt.com"
+
+#. Author of the plugin
+#: flotille-bridge-to-gatherpress.php:9
+msgid "Patricia BT"
+msgstr "Patricia BT"
+
+#. Description of the plugin
+#: flotille-bridge-to-gatherpress.php:5
+msgid "Additions for GatherPress, each one switched on or off: RSVP emails, sender addresses, price, organizers, past label, calendar filter and colors, MEC import."
+msgstr "Des ajouts pour GatherPress, chacun activé ou désactivé séparément : e-mails de réservation, adresses d’expédition, prix, organisateurs et organisatrices, libellé d’évènement passé, filtre et couleurs du calendrier, importation MEC."
+
+#. Plugin URI of the plugin
+#: flotille-bridge-to-gatherpress.php:4
+msgid "https://www.webpresencecare.com/plugins"
+msgstr "https://www.webpresencecare.com/plugins"
+
+#. Plugin Name of the plugin
+#: flotille-bridge-to-gatherpress.php:3
+msgid "Flotille Bridge to GatherPress - Integrations for GatherPress"
+msgstr "Flotille Bridge to GatherPress - Intégrations pour GatherPress"
