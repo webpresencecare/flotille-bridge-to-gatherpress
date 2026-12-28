@@ -4,7 +4,7 @@ Tags: gatherpress, events, rsvp, calendar, import
 Requires at least: 7.2
 Tested up to: 7.2
 Requires PHP: 8.4
-Stable tag: 0.2.8
+Stable tag: 0.2.9
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -41,6 +41,9 @@ With RSVP emails on, a person's name, email address, answer and number of guests
 Deleting the plugin keeps its data unless "Delete data on uninstall" is on in a site's settings (each site decides for itself): then its settings, prices, organizers and topic colors go. GatherPress's events, topics, venues and RSVPs stay, imported ones too.
 
 == Changelog ==
+
+= 0.2.9 =
+* Ready for PHP 8.6: an internal constant has a new name, because PHP 8.6 reports the old one as deprecated. No change in behavior.
 
 = 0.2.8 =
 * Translations: a text that was one entry with two meanings is now two entries for translators. No change in behavior.

@@ -3,7 +3,7 @@
  * Plugin Name:       Flotille Bridge to GatherPress - Integrations for GatherPress
  * Plugin URI:        https://www.webpresencecare.com/plugins
  * Description:       Additions for GatherPress, each one switched on or off: RSVP emails, sender addresses, price, organizers, past label, calendar filter and colors, MEC import.
- * Version:           0.2.8
+ * Version:           0.2.9
  * Requires at least: 7.2
  * Requires PHP:      8.4
  * Author:            Patricia BT
@@ -26,7 +26,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'FLOTILLE_BRIDGE_TO_GATHERPRESS_VERSION', '0.2.8' );
+define( 'FLOTILLE_BRIDGE_TO_GATHERPRESS_VERSION', '0.2.9' );
 define( 'FLOTILLE_BRIDGE_TO_GATHERPRESS_FILE', __FILE__ );
 define( 'FLOTILLE_BRIDGE_TO_GATHERPRESS_DIR', __DIR__ );
 
