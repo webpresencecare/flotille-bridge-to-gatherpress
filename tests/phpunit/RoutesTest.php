@@ -82,7 +82,7 @@ class RoutesTest extends Bridge_TestCase {
 				)
 			)
 		);
-		$this->assertArrayNotHasKey( '/' . Routes::NAMESPACE . '/nopolicy', $routes );
+		$this->assertArrayNotHasKey( '/' . Routes::REST_NAMESPACE . '/nopolicy', $routes );
 	}
 
 	public function test_public_route_needs_a_reason(): void {
@@ -100,7 +100,7 @@ class RoutesTest extends Bridge_TestCase {
 				)
 			)
 		);
-		$this->assertArrayNotHasKey( '/' . Routes::NAMESPACE . '/open', $routes );
+		$this->assertArrayNotHasKey( '/' . Routes::REST_NAMESPACE . '/open', $routes );
 	}
 
 	public function test_own_permission_callback_is_refused(): void {
@@ -119,14 +119,14 @@ class RoutesTest extends Bridge_TestCase {
 				)
 			)
 		);
-		$this->assertArrayNotHasKey( '/' . Routes::NAMESPACE . '/own', $routes );
+		$this->assertArrayNotHasKey( '/' . Routes::REST_NAMESPACE . '/own', $routes );
 	}
 
 	public function test_route_registered_around_routes_is_removed(): void {
 		$this->setExpectedIncorrectUsage( Routes::class . '::drop_undeclared' );
 		$routes = $this->with_routes(
 			static fn() => register_rest_route(
-				Routes::NAMESPACE,
+				Routes::REST_NAMESPACE,
 				'/sneaky',
 				array(
 					'methods'             => 'GET',
@@ -135,8 +135,8 @@ class RoutesTest extends Bridge_TestCase {
 				)
 			)
 		);
-		$this->assertArrayNotHasKey( '/' . Routes::NAMESPACE . '/sneaky', $routes );
-		$this->assertSame( 404, $this->get( '/' . Routes::NAMESPACE . '/sneaky' ) );
+		$this->assertArrayNotHasKey( '/' . Routes::REST_NAMESPACE . '/sneaky', $routes );
+		$this->assertSame( 404, $this->get( '/' . Routes::REST_NAMESPACE . '/sneaky' ) );
 	}
 
 	public function test_public_route_answers_and_is_listed_as_public(): void {
@@ -154,9 +154,9 @@ class RoutesTest extends Bridge_TestCase {
 			)
 		);
 		wp_set_current_user( 0 );
-		$this->assertSame( 200, $this->get( '/' . Routes::NAMESPACE . '/hello' ) );
-		$this->assertTrue( Routes::is_public( '/' . Routes::NAMESPACE . '/hello', 'GET' ) );
-		$this->assertFalse( Routes::is_public( '/' . Routes::NAMESPACE . '/settings', 'GET' ) );
+		$this->assertSame( 200, $this->get( '/' . Routes::REST_NAMESPACE . '/hello' ) );
+		$this->assertTrue( Routes::is_public( '/' . Routes::REST_NAMESPACE . '/hello', 'GET' ) );
+		$this->assertFalse( Routes::is_public( '/' . Routes::REST_NAMESPACE . '/settings', 'GET' ) );
 	}
 
 	public function test_refine_only_narrows(): void {
@@ -175,7 +175,7 @@ class RoutesTest extends Bridge_TestCase {
 			)
 		);
 		wp_set_current_user( 0 );
-		$this->assertSame( 401, $this->get( '/' . Routes::NAMESPACE . '/narrow' ) );
+		$this->assertSame( 401, $this->get( '/' . Routes::REST_NAMESPACE . '/narrow' ) );
 		$request = new WP_REST_Request( 'GET', '/' );
 		$this->assertFalse( Routes::allows( 'manage_site', $request, '', '__return_true' ), 'A refinement cannot allow what the policy refused.' );
 	}
@@ -196,7 +196,7 @@ class RoutesTest extends Bridge_TestCase {
 		);
 		$item  = self::factory()->post->create( array( 'post_type' => self::TYPE ) );
 		$other = self::factory()->post->create();
-		$route = '/' . Routes::NAMESPACE . '/items/';
+		$route = '/' . Routes::REST_NAMESPACE . '/items/';
 		wp_set_current_user( $this->user( 'editor' ) );
 		$this->assertSame( 403, $this->get( $route . $item ) );
 		$this->assertSame( 200, rest_do_request( new WP_REST_Request( 'GET', '/wp/v2/posts/' . $other ) )->get_status(), 'The editor can edit that post through core.' );

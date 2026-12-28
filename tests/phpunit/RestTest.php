@@ -20,7 +20,7 @@ class RestTest extends Bridge_TestCase {
 	 * @return WP_REST_Response
 	 */
 	private function call( string $method = 'GET', array $body = array() ): WP_REST_Response {
-		$request = new WP_REST_Request( $method, '/' . Routes::NAMESPACE . '/settings' );
+		$request = new WP_REST_Request( $method, '/' . Routes::REST_NAMESPACE . '/settings' );
 		if ( $body ) {
 			$request->set_header( 'Content-Type', 'application/json' );
 			$request->set_body( (string) wp_json_encode( $body ) );

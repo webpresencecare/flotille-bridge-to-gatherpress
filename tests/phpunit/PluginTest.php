@@ -65,7 +65,7 @@ class PluginTest extends Bridge_TestCase {
 	}
 
 	public function test_registers_the_route_and_no_feature_by_default(): void {
-		$this->assertArrayHasKey( '/' . Routes::NAMESPACE . '/settings', rest_get_server()->get_routes() );
+		$this->assertArrayHasKey( '/' . Routes::REST_NAMESPACE . '/settings', rest_get_server()->get_routes() );
 		$this->assertSame( array(), Plugin::features() );
 	}
 

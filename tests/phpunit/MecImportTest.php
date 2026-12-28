@@ -311,7 +311,7 @@ class MecImportTest extends Bridge_TestCase {
 	public function test_routes_for_site_administrators_while_the_feature_is_on(): void {
 		$this->mec_event( array() );
 		$call = static function ( string $method, array $body = array() ): WP_REST_Response {
-			$request = new WP_REST_Request( $method, '/' . Routes::NAMESPACE . '/mec-import' );
+			$request = new WP_REST_Request( $method, '/' . Routes::REST_NAMESPACE . '/mec-import' );
 			foreach ( $body as $key => $value ) {
 				$request->set_param( $key, $value );
 			}

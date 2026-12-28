@@ -59,7 +59,7 @@ Before tagging a release, go through every point for the code that changed since
 
 ### PHP and standards
 
-23. [ ] **PHP 8.4 and 8.5 clean**: no implicitly nullable parameters (`Type $x = null`), no dynamic properties, nothing deprecated.
+23. [ ] **PHP 8.4, 8.5 and 8.6 clean**: no implicitly nullable parameters (`Type $x = null`), no dynamic properties, nothing deprecated.
 24. [ ] **No call home**: no telemetry; every outside request on the owner's opt-in, listed in the README (Outside services).
 25. [ ] **Personal data**: the plugin keeps none of its own today (its note on an RSVP holds the answer and guest count; a deleted RSVP's name and email address wait in WP-Cron only until its email is sent; the count of recent emails holds a person's name and last answer for 20 minutes, under a hash of event and address; after too many emails the address waits in WP-Cron for at most 10 minutes). If that changes: a retention for what is kept, and a privacy exporter and eraser (`includes/class-privacy.php` has the policy text only).
 

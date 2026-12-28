@@ -135,8 +135,8 @@ class RouteSecurityTest extends Bridge_TestCase {
 	public function test_every_route_of_the_namespace_refuses_outsiders(): void {
 		$this->activate_for_network();
 		$id     = $this->private_posts();
-		$routes = rest_get_server()->get_routes( Routes::NAMESPACE );
-		$prefix = '/' . Routes::NAMESPACE;
+		$routes = rest_get_server()->get_routes( Routes::REST_NAMESPACE );
+		$prefix = '/' . Routes::REST_NAMESPACE;
 		$this->assertNotEmpty( $routes );
 		$declared = array_column( Routes::declared( 'rest' ), 'route' );
 		foreach ( $this->outsiders() as $who => $user ) {
